@@ -42,9 +42,9 @@ duckdb = ["duckdb>=1.0"]
 dev = ["pytest>=8.0"]
 
 [project.urls]
-Homepage = "https://github.com/DataMLS/worldloom"
-Repository = "https://github.com/DataMLS/worldloom"
-Issues = "https://github.com/DataMLS/worldloom/issues"
+Homepage = "https://github.com/mukenlabs/worldloom"
+Repository = "https://github.com/mukenlabs/worldloom"
+Issues = "https://github.com/mukenlabs/worldloom/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["worldloom"]
